@@ -1,0 +1,131 @@
+
+income_statement:
+  revenue:
+    description: "Total revenue generated from business operations"
+    aliases:
+      - Revenue
+      - Net Sales
+      - Sales
+    type: extracted
+    unit: PKR
+    comparison: higher_is_generally_better
+
+  revenue_growth:
+    description: "Percentage change in revenue compared with previous year"
+    type: calculated
+    formula: "((revenue_current - revenue_previous) / revenue_previous) * 100"
+    unit: percentage
+
+  gross_profit:
+    description: "Revenue less cost of sales"
+    aliases:
+      - Gross Profit
+    type: extracted_or_calculated
+    formula: "revenue - cost_of_sales"
+    unit: PKR
+
+  profit_before_tax:
+    description: "Profit before income tax"
+    aliases:
+      - Profit Before Tax
+      - Profit Before Taxation
+      - PBT
+    type: extracted
+    unit: PKR
+
+  profit_after_tax:
+    description: "Profit after income tax"
+    aliases:
+      - Profit After Tax
+      - Profit for the Year
+      - Profit After Taxation
+      - PAT
+    type: extracted
+    unit: PKR
+
+  net_profit_margin:
+    description: "Percentage of revenue retained as profit after tax"
+    type: calculated
+    formula: "(profit_after_tax / revenue) * 100"
+    unit: percentage
+
+  earnings_per_share:
+    description: "Earnings attributable to each ordinary share"
+    aliases:
+      - Earnings Per Share
+      - EPS
+      - Basic Earnings Per Share
+    type: extracted
+    unit: PKR_per_share
+
+balance_sheet:
+
+  total_assets:
+    description: "Total assets reported in the consolidated statement of financial position"
+    aliases:
+      - Total Assets
+    type: extracted
+    unit: PKR_thousand
+    comparison: higher_requires_context
+
+  total_liabilities:
+    description: "Total liabilities of the company"
+    aliases:
+      - Total Liabilities
+    type: extracted
+    unit: PKR_thousand
+    comparison: lower_is_generally_better
+
+  total_equity:
+    description: "Total equity including non-controlling interests"
+    aliases:
+      - Total Equity
+    type: extracted
+    unit: PKR_thousand
+    comparison: higher_is_generally_better
+
+  current_assets:
+    description: "Total current assets"
+    aliases:
+      - Current Assets
+      - Total Current Assets
+    type: extracted
+    unit: PKR_thousand
+
+  current_liabilities:
+    description: "Total current liabilities"
+    aliases:
+      - Current Liabilities
+      - Total Current Liabilities
+    type: extracted
+    unit: PKR_thousand
+
+  cash_and_cash_equivalents:
+    description: "Cash and bank balances reported by the company"
+    aliases:
+      - Cash and Cash Equivalents
+      - Cash and Bank Balances
+    type: extracted
+    unit: PKR_thousand
+    comparison: higher_is_generally_better
+
+  long_term_financing:
+    description: "Non-current long-term financing"
+    aliases:
+      - Long Term Financing
+    type: extracted
+    unit: PKR_thousand
+
+  current_portion_of_long_term_financing:
+    description: "Current portion of long-term financing"
+    aliases:
+      - Current Portion of Long Term Financing
+    type: extracted
+    unit: PKR_thousand
+
+  total_borrowings:
+    description: "Total financing excluding lease liabilities"
+    type: calculated
+    formula: "long_term_financing + current_portion_of_long_term_financing"
+    unit: PKR_thousand
+    comparison: lower_is_generally_better

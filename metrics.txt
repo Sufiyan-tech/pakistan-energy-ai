@@ -1,0 +1,10 @@
+Section	Information we need
+Financial statements	Revenue, profit, assets, liabilities and equity
+Cash flow statements	Operating, investing and financing cash flows
+Financial highlights	Historical financial performance
+Operations	Oil, gas and other hydrocarbon production
+Reserves	Proved and probable reserves
+Exploration	Wells drilled, discoveries and exploration activity
+Development	Development expenditure and projects
+Risk management	Production, commodity price and financial risks
+Management discussion	Reasons behind financial performance and future outlook
